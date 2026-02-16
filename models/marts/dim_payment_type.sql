@@ -1,0 +1,1 @@
+select distinct payment_type, {{ get_payment_type(payment_type) }} from {{ ref("int_trips_unioned") }}
